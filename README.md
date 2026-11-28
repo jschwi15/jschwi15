@@ -19,4 +19,4 @@ Also: a WGU Excellence Award for a steel surface defect vision pipeline (classif
 
 Python, SQL, PyTorch, scikit-learn, computer vision, NLP, RAG, FastAPI, Docker, Git, CI/CD, Google Cloud, Azure, MLflow, JavaScript, C#
 
-[LinkedIn](https://www.linkedin.com/in/justin-schwinn-8187a8409)
+[LinkedIn](https://www.linkedin.com/in/justinschwinn)
